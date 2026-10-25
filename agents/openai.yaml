@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trace to Practice · 对话经验蒸馏"
+  short_description: "Distill task histories into evidence-backed workflows"
+  default_prompt: "使用 $trace-to-practice 蒸馏指定范围的任务历史，先建立证据索引，再提出并按已有授权落实工作流改进，最后列出使用习惯建议。"

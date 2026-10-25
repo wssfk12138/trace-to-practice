@@ -1,0 +1,36 @@
+{
+  "thread": {
+    "id": "example-thread",
+    "title": "Synthetic example"
+  },
+  "captured_at": "2026-01-03T12:00:00+00:00",
+  "export_scope": "Synthetic data only; one user request and one final answer",
+  "page": {
+    "hasMore": false
+  },
+  "turns": [
+    {
+      "id": "example-turn",
+      "startedAt": "2026-01-02T10:00:00+00:00",
+      "completedAt": "2026-01-02T11:00:00+00:00",
+      "items": [
+        {
+          "id": "u1",
+          "type": "userMessage",
+          "content": [
+            {
+              "type": "text",
+              "text": "Build a small index"
+            }
+          ]
+        },
+        {
+          "id": "a1",
+          "type": "agentMessage",
+          "phase": "final_answer",
+          "text": "Index created"
+        }
+      ]
+    }
+  ]
+}
