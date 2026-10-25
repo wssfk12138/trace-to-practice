@@ -22,7 +22,7 @@
 
 Trace to Practice is an Agent Skill for reviewing AI coding-assistant task histories. It first creates an evidence index, then supports deeper analysis where needed, and turns useful findings into agent rules, project documentation, reusable skills, persistent memory, or suggestions for working with AI.
 
-Use it for periodic retrospectives or recurring collaboration problems. Small reviews can stay in the current model and conversation; the workflow does not require extra chats or calls to another provider.
+Use it for periodic retrospectives or recurring collaboration problems. The default workflow uses local scripts for mechanical indexing, a cost-effective model for organization and initial scoring, and a high-reasoning model for deeper distillation. Confirm cost suitability before bulk review and capability suitability before distillation; reuse explicit choices already made. A user-approved small review can stay with one model without a new chat.
 
 This is the English project overview. The current SKILL.md and detailed reference documents are primarily in Chinese; this README does not imply that every bundled document has been translated.
 
@@ -49,6 +49,12 @@ According to the [current Codex documentation](https://learn.chatgpt.com/docs/bu
 
 Other clients or existing installations may use different locations. Follow the client’s supported skill mechanism. Codex supports symlinked skill folders and detects changes; if a new skill does not appear, follow the client’s refresh or restart instructions.
 
+### Install a release
+
+Download `trace-to-practice-v1.1.0.zip` from the [v1.1.0 release](https://github.com/wssfk12138/trace-to-practice/releases/tag/v1.1.0). Extract its `trace-to-practice` folder into `~/.agents/skills/`. The resulting path must be `~/.agents/skills/trace-to-practice/SKILL.md`, without an extra version directory. On Windows, use `%USERPROFILE%/.agents/skills/trace-to-practice/`. Preserve local customizations before updating and avoid duplicate installations with the same skill name.
+
+This is a standalone skill ZIP with its references and scripts, usable without approval in the OpenAI plugin directory. Invoke `$trace-to-practice` in Codex after installation; refresh or restart if your client does not detect it.
+
 ### Generate your first index
 
 ```bash
@@ -68,6 +74,15 @@ original requirements from new requests, and reuse unchanged material from
 the previous review. Provide read-only recommendations first; apply changes
 only within existing authorization. End with suggestions for my working habits.
 ```
+
+## Model roles and cost control
+
+1. **Local scripts** extract candidates, hashes, and evidence locations without model calls.
+2. **A cost-effective model** merges task chains, classifies feedback, attributes outcomes, and proposes scores. Check a small representative batch before scaling up; correct systematic errors first.
+3. **A high-reasoning model** consumes the indexed report, revisits pivotal evidence and disputes, and designs workflow improvements without routinely rereading every source.
+4. **Authorized implementation** updates existing authoritative files, verifies changes, and presents working-habit suggestions.
+
+If a stage choice is missing, confirm it before that stage starts. Users may preselect both models or explicitly accept one model for both stages. The skill does not demand proof of model rankings, bind a brand, silently call another provider, or create chats. It defines a workflow and handoff contract, not an automatic model router or a measured savings guarantee. See [model stages and confirmation](references/model-stages.md).
 
 ## Input format
 
@@ -160,6 +175,8 @@ See the [scoring and evidence reference](references/scoring-and-evidence.md) for
 - **Questions remain review candidates.** A message marked as final may be a clarification. delivery_looks_like_question is a review hint, not a completion decision.
 - **Extraction is not a conclusion.** Exports may truncate messages or omit tool traces. The quality report discloses limits; important findings need original evidence.
 - **Authorized changes only.** Recommendations do not automatically authorize edits to rules, project files, or settings.
+
+The published data-handling policy is the [Privacy Policy](PRIVACY.md).
 
 ## Compatibility
 
