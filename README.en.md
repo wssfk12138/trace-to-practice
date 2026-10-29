@@ -26,7 +26,7 @@ Use it for periodic retrospectives or recurring collaboration problems. The defa
 
 This is the English project overview. The current SKILL.md and detailed reference documents are primarily in Chinese; this README does not imply that every bundled document has been translated.
 
-> **Sponsor:** [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK) sponsors model access for this project. It offers an AI model gateway for models including DeepSeek, GLM, Kimi, GPT, and Claude, and advertises US$3 in trial credit on registration. Check the provider's website for current offers, model availability, and service terms. The author receives referral compensation when you register or purchase through this link, helping fund maintenance. Sponsorship does not influence the skill's behavior, analysis, or recommendations. [Sponsor details ↓](#sponsor)
+> **Sponsor:** [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=trace-to-practice) sponsors model access for this project. It offers an AI model gateway for models including DeepSeek, GLM, Kimi, GPT, and Claude, and advertises US$3 in trial credit on registration. Check the provider's website for current offers, model availability, and service terms. The author receives referral compensation when you register or purchase through this link, helping fund maintenance. Sponsorship does not influence the skill's behavior, analysis, or recommendations. [Sponsor details ↓](#sponsor)
 
 ## Why use it?
 
@@ -252,12 +252,12 @@ Original code and documentation are licensed under [MIT](LICENSE). Third-party n
 
 <h3><img src="assets/readme/fastai-icon.png" alt="FastAI icon" height="34" valign="middle"> FastAI · Model sponsor</h3>
 
-[FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK) provides an AI model gateway with models including DeepSeek, GLM, Kimi, GPT, and Claude, plus image and video generation. The provider describes its Chinese-model groups as self-hosted deployments and advertises US$3 in trial credit on registration. Consult FastAI for current plans, available models, offers, and service details.
+[FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=trace-to-practice) provides an AI model gateway with models including DeepSeek, GLM, Kimi, GPT, and Claude, plus image and video generation. The provider describes its Chinese-model groups as self-hosted deployments and advertises US$3 in trial credit on registration. Consult FastAI for current plans, available models, offers, and service details.
 
 The author receives referral compensation when you register or purchase through the links above. This supports project maintenance. Sponsorship does not influence skill behavior, analysis, or recommendations, and does not constitute an endorsement of service quality.
 
 <p align="center">
-  <a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK">
+  <a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK&amp;utm=trace-to-practice">
     <img src="https://img.shields.io/badge/FastAI-Register_and_try-4F7CFF?style=for-the-badge" alt="Register with FastAI">
   </a>
 </p>

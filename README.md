@@ -24,7 +24,7 @@ Trace to Practice 是一个面向 AI 编程助手任务历史的蒸馏技能。�
 
 它适合定期复盘，也适合排查反复出现的协作问题。默认由本地脚本做机械索引、性价比模型做整理与初评、旗舰模型做深度蒸馏。批量整理前确认成本选择，深度蒸馏前确认能力选择；已有明确选择不重复询问。小规模任务可在用户接受后由同一模型完成，不强制换窗。
 
-> **赞助商**：[FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK) 是本项目的模型赞助商。如果你需要接入 DeepSeek、GLM、Kimi、GPT、Claude 等模型，可以了解其模型中转服务；注册即送 3 美元体验金，套餐、模型可用性与质量以服务商页面为准。通过此链接注册或充值，作者会获得返利，用于继续维护本项目。赞助不影响技能功能、分析结论和推荐。[查看赞助说明 ↓](#sponsor)
+> **赞助商**：[FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=trace-to-practice) 是本项目的模型赞助商。如果你需要接入 DeepSeek、GLM、Kimi、GPT、Claude 等模型，可以了解其模型中转服务；注册即送 3 美元体验金，套餐、模型可用性与质量以服务商页面为准。通过此链接注册或充值，作者会获得返利，用于继续维护本项目。赞助不影响技能功能、分析结论和推荐。[查看赞助说明 ↓](#sponsor)
 
 ## 为什么需要它
 
@@ -251,12 +251,12 @@ GitHub Actions 会运行同一套测试和匿名示例索引。CI 配置只有�
 
 <h3><img src="assets/readme/fastai-icon.png" alt="FastAI 图标" height="34" valign="middle"> FastAI · 模型赞助商</h3>
 
-如果你正在寻找稳定、实惠的 AI 模型中转服务，可以看看 [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK)。它支持 DeepSeek、GLM、Kimi、GPT、Claude 等模型，也提供图片与视频生成能力；国模分组采用大厂自部署模型，注册即送 3 美元体验金。具体套餐、可用模型和服务质量以 FastAI 页面为准。
+如果你正在寻找稳定、实惠的 AI 模型中转服务，可以看看 [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=trace-to-practice)。它支持 DeepSeek、GLM、Kimi、GPT、Claude 等模型，也提供图片与视频生成能力；国模分组采用大厂自部署模型，注册即送 3 美元体验金。具体套餐、可用模型和服务质量以 FastAI 页面为准。
 
 通过上方链接注册或充值，作者会获得返利，用于继续维护本项目。赞助不影响技能功能、分析结论和推荐，也不代表对服务质量的背书。
 
 <p align="center">
-  <a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK">
+  <a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK&amp;utm=trace-to-practice">
     <img src="https://img.shields.io/badge/FastAI-%E6%B3%A8%E5%86%8C%E4%B8%8E%E4%BD%93%E9%AA%8C-4F7CFF?style=for-the-badge" alt="FastAI 注册与体验">
   </a>
 </p>
