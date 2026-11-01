@@ -1,6 +1,6 @@
 ---
 name: trace-to-practice
-description: Periodically distill task histories into evidence-backed workflow improvements, reusable skills, scoped agent rules, persistent memory, and user habit suggestions while controlling review cost. Use for conversation retrospectives, recurring agent-error analysis, or 对话蒸馏/工作流复盘 across tasks. Do not use for a simple one-chat summary or ML model knowledge distillation.
+description: Distill task histories into evidence-backed improvements and help apply the findings. Use for 对话蒸馏/工作流复盘, recurring agent-error analysis, or applying prior retrospective findings. Not for a simple chat summary, unrelated memory setup, or ML model distillation.
 ---
 
 # Trace to Practice · 对话经验蒸馏
@@ -10,6 +10,8 @@ description: Periodically distill task histories into evidence-backed workflow i
 ## 1. 确定本轮边界
 
 复用用户已给出的时间、项目和目标，记录时区、采集截止、来源及可见性。默认只读调查；用户已授权落实的对象直接推进，不重复确认。修改业务项目、创建新聊天、切换模型、付费调用和发布分别遵守已有授权。
+
+若本轮只落实已有蒸馏结论，先核对来源、适用范围、已有授权和依赖的当前状态，直接进入第 4 节；证据不足时仅补查对应结论，不重做整轮历史分析或重复询问已确定的模型选择。
 
 先查上一轮索引和来源哈希，再列出本轮新增或变化的对话。上一轮未得到反馈的任务，即使内容未变，也要检查是否出现了新反馈。续接、分叉、重试和同一故障复现归为一条任务链，统计时不冒充多个独立案例。
 
@@ -39,12 +41,16 @@ description: Periodically distill task histories into evidence-backed workflow i
 
 按 [分析与落地规范](references/analysis-and-actions.md) 将建议分到：全局 AGENTS、项目约定、可复用 skill、持久记忆、用户使用习惯。优先修改现有权威位置；通用规则短而稳定，细节放条件路由。个人偏好不写入公开技能，临时状态不写成永久规则。
 
+先按该规范核对原始需求、有效变更与交付覆盖，区分缺陷、偏好、环境限制和假设。结论依赖产物现状时才检查对应文件或运行证据；当前状态不能倒推历史交付，模型能力也不能代替证据。
+
 ## 4. 落实、验证和交接
 
-对已授权改动先核对现有内容，保存必要回退点，合并过期或冲突规则。每条建议记录证据、目标文件、预期收益、实际状态及验证结果；未修改的建议明确标为 proposed，不能写成已完成。
+每轮先给出最值得落实的变化，数量由证据决定；说明落点、下次何时使用和预期行为，无合适变化时允许不新增记录。需要建立、接入、合并或修正记忆与项目规则，或用户不知道如何使用成果时，读取 [经验落地指南](references/practice-integration.md)。普通报告只用上述分析规范，不默认加载模板和案例。
+
+对已授权改动先核对现有内容，保存必要回退点，合并过期或冲突规则。缺少写入授权时，先在回复中展示具体修改、读取入口及回退方式，再集中询问；只读任务不创建或修改持久记录。每条行动按分析规范记录实际状态；未修改的建议明确标为 proposed。
 
 技能新增或更新必须检查触发与不触发场景、授权边界和真实入口。脚本修改运行相关测试；小型真实材料验证索引可定位和截断提示，不为验证读取所有历史或付费探测。运行索引成功不代表语义结论正确，静态样例通过不代表实际提效。
 
-交付本轮 manifest、任务索引、分析报告、变更记录与必要回执，原文只保留一份权威来源。下轮优先复用已核验卡片及来源哈希。用户习惯建议集中在任务结束时呈现，写观察到的行为、影响和可试行办法，不评价人格。
+完整蒸馏交付本轮 manifest、任务索引、分析报告、变更记录与必要回执；允许在已有报告中合并相关记录，原文只保留一份权威来源。仅落实已有结论时复用原索引，补记本次变化与验证。下轮优先复用已核验卡片及来源哈希，按实际后续证据修正或撤回失效经验，不默认建台账、定时任务或监督对话。用户习惯建议集中在任务结束时呈现，写观察到的行为、影响和可试行办法，不评价人格。
 
 只有可比较的真实账单或统一口径测量才能声称节省比例。区分 token 事件、请求、累计读数、缓存、延迟和货币成本；用固定截止与同一分母，明确估算及未知。工具脚本不自动提供成本结论。

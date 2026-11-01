@@ -1,7 +1,7 @@
 # Privacy Policy — Trace to Practice
 
 Effective date: 2026-10-25  
-Last updated: 2026-10-26  
+Last updated: 2026-10-31<br>
 Publisher: wssfk12138 (project maintainer)  
 Contact: https://github.com/wssfk12138/trace-to-practice/issues
 
@@ -14,6 +14,7 @@ The plugin processes only the material you choose to provide:
 - Conversation snapshots you select, which may contain thread, turn, and message identifiers, titles, user and assistant text, timestamps, tool names, and other fields present in the exported JSON.
 - The input and output directory paths you specify.
 - Generated local files such as task cards, an index, a quality report, and a manifest.
+- Existing rule, project, or memory documents you authorize the agent to inspect or edit when applying findings, and relevant artifact evidence needed for those findings.
 
 The indexer reads the input directory you specify and writes to the output directory you specify. It does not scan your device, read platform databases, access account configuration, or collect credentials.
 
@@ -26,6 +27,7 @@ The plugin uses the selected material to:
 - Build an evidence index and candidate task cards.
 - Help you compare original requirements, delivery, later feedback, and unresolved gaps.
 - Suggest scoped improvements to agent rules, project documentation, skills, memory, or working habits.
+- Apply and verify those improvements within your authorization, reusing existing documents where appropriate. The skill does not establish background monitoring or automatic memory writes.
 
 The plugin does not use the material for advertising, behavioral profiling, model training, or unrelated purposes.
 
@@ -34,6 +36,8 @@ The plugin does not use the material for advertising, behavioral profiling, mode
 The plugin does not collect or transmit your snapshots or generated outputs to the publisher. Its Python indexer makes no network calls, calls no model, and includes no analytics, telemetry, cookies, or tracking.
 
 When you ask an AI client to read or analyze the material, that client and the model provider you selected may process the content under their own terms and privacy policies. They are independent services, not controlled by this plugin. GitHub processes repository, issue, and comment data under GitHub's terms when you visit the project or contact support through GitHub.
+
+This also applies to locally stored memory or project documents read by the agent. Local storage does not guarantee local-only model processing. Bundled practice examples are fictional; private user records are not part of the public templates.
 
 The publisher does not receive your local inputs or outputs through the plugin. Information you voluntarily post in a public GitHub issue is visible to others and is processed to respond to your request.
 
@@ -52,6 +56,7 @@ You control:
 - Where to write outputs and when to delete them.
 - Whether to use relative path mode, which avoids writing absolute local paths by default.
 - Whether to share any report or issue content publicly.
+- Whether to apply recommendations, which existing documents to change, and whether to keep a report-only result. You can revise or withdraw memory entries; removing an entry does not erase copies already processed or retained by your client or provider.
 
 Review generated files before sharing them. Do not upload private snapshots, reports, or local paths to a public repository or issue.
 

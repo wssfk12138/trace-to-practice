@@ -41,7 +41,7 @@ Trace to Practice 把顺序倒过来：
 
 ### 作为技能安装
 
-把整个仓库安装到客户端的技能目录，而不是只复制 `SKILL.md`。`references/` 和 `scripts/` 都是技能的一部分。
+把整个仓库安装到客户端的技能目录，而不是只复制 `SKILL.md`。引用、脚本、案例和模板都是技能的一部分；模板仅在需要时使用。
 
 按 [Codex 当前官方文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)，个人技能放在 `~/.agents/skills/`。将完整仓库目录复制或链接为 `~/.agents/skills/trace-to-practice/`，确保其中直接包含 `SKILL.md`；Windows 对应用户目录下的 `.agents/skills/trace-to-practice/`。
 
@@ -125,6 +125,26 @@ python scripts/build_index.py \
 
 技能把建议落在五个位置：全局 `AGENTS.md`、项目约定、可复用 skill、持久记忆和用户使用习惯。优先修改已有的权威位置，避免同一事实在多处重复维护。
 
+### 蒸馏之后如何使用
+
+先检查原始需求、有效变更和交付是否对应，必要时核对相关产物；再区分确定缺陷、明确偏好、环境限制与待验证经验。报告优先列出最值得落实的变化，说明下次何时使用、从哪里读取和如何验证，不凑固定数量。
+
+需要落地时，技能会检查已有规则与记忆入口，给出具体修改预览；已授权部分直接落实，缺少授权时集中询问。已有体系优先合并；没有体系时可从一个私有记忆页或项目规则补丁开始。也可以只保留报告。普通 Markdown 即可，不要求 Obsidian、数据库或后台服务。
+
+- [经验落地指南](references/practice-integration.md)：选择落点、接通读取入口、维护与撤回。
+- [三个虚构案例](examples/practice-cases.md)：从零建立、合并已有体系、修正失效经验。
+- 可选模板：[记忆条目](assets/templates/memory-entry.md)、[私有索引](assets/templates/memory-index.md)、[项目入口](assets/templates/project-index.md)。只选需要的内容，不批量创建文件。
+
+```text
+使用 $trace-to-practice 落实上一轮已核验的建议。
+先检查现有规则与记忆入口，给我具体修改预览和下次使用方式。
+目前只读，不修改文件；已有报告不需要重新蒸馏。
+```
+
+文件写入、宿主能找到文件、后续任务正确使用，是不同验证层级。自定义文件名不会自动获得读取能力。技能会明确哪些已验证；没有后续观察时不宣称提效。案例中的结果均为演示，不是产品效果数据。
+
+本节描述当前源码中的落地流程；上方 v1.1.0 Release 是既有发布版本，不包含本次新增指南、模板和案例。
+
 ## 索引输出
 
 | 文件 | 内容 | 可以拿来做什么 |
@@ -191,15 +211,19 @@ trace-to-practice/
 ├── SKILL.md                         # 触发边界与四阶段工作流
 ├── references/
 │   ├── scoring-and-evidence.md      # 评分、归因、证据与输入契约
-│   └── analysis-and-actions.md      # 交接包与五类修改落点
+│   ├── model-stages.md              # 模型分工与阶段确认
+│   ├── analysis-and-actions.md      # 需求覆盖、归因与修改落点
+│   └── practice-integration.md      # 按需落地、接入和维护
 ├── scripts/
 │   └── build_index.py               # 本地索引器
 ├── tests/
 │   └── test_build_index.py          # 合成数据测试
 ├── examples/snapshots/              # 匿名示例
+├── examples/practice-cases.md       # 三个虚构落地案例
 ├── agents/openai.yaml               # 客户端展示元数据
 ├── .github/workflows/test.yml       # Python 3.10–3.13 CI
 ├── assets/readme/                   # 品牌图标、赞赏码与素材说明
+├── assets/templates/                # 按需使用的记忆与项目入口模板
 ├── LICENSE
 ├── README.en.md                    # 英文说明
 └── README.md

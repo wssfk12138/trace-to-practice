@@ -43,7 +43,7 @@ Trace to Practice uses a more verifiable process:
 
 ### Install as a skill
 
-Install the entire repository directory, including references and scripts, rather than copying only SKILL.md.
+Install the entire repository directory, including references, scripts, examples, and optional templates, rather than copying only SKILL.md. Use templates only when needed.
 
 According to the [current Codex documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills), personal skills belong in `~/.agents/skills/`. Copy or link this repository to `~/.agents/skills/trace-to-practice/`, with SKILL.md directly inside that folder. On Windows, use the corresponding .agents/skills/trace-to-practice folder under your user profile.
 
@@ -130,6 +130,27 @@ Filtering uses turn intervals, not precise per-message timestamps. Other platfor
 
 Findings belong in one of five places: global AGENTS.md rules, project conventions, reusable skills, persistent memory, or suggestions for user working habits. Prefer an existing authoritative location over maintaining duplicate rules.
 
+### Using the findings afterward
+
+Check original requirements, effective changes, and delivery coverage first; inspect relevant artifacts only when the conclusion depends on them. Distinguish confirmed defects, explicit preferences, environment limits, and hypotheses. Lead with the most useful actions, their next-use conditions, entry points, and verification methods, without a fixed quota.
+
+For implementation, inspect existing rules and memory entry points and present concrete changes. Apply already-authorized changes; ask once about the remaining scope. Extend an existing setup, or start with one private memory page or a project-rule patch. A report-only result is valid. Plain Markdown is enough; Obsidian, databases, and background services are not required.
+
+- [Practice integration guide](references/practice-integration.md): choose a destination, connect retrieval, maintain, and withdraw entries.
+- [Three fictional cases](examples/practice-cases.md): start small, merge an existing setup, and correct stale knowledge.
+- Optional templates: [memory entry](assets/templates/memory-entry.md), [private index](assets/templates/memory-index.md), and [project entry point](assets/templates/project-index.md). Select only what is useful.
+
+```text
+Use $trace-to-practice to apply findings already reviewed in the previous report.
+Inspect existing rules and memory entry points, then show concrete changes and
+how the next task would use them. For now, remain read-only; do not edit files
+or repeat the historical analysis.
+```
+
+Writing files, verifying host discovery, and observing correct behavior in later tasks are separate levels of evidence. Custom filenames do not automatically enable retrieval. Unobserved outcomes remain unverified; the fictional cases are teaching examples, not product efficacy data. Detailed guides and templates are primarily in Chinese.
+
+This section describes the current source workflow. The existing v1.1.0 release linked above does not include these new guides, templates, or cases.
+
 ## Index outputs
 
 | File | Contents | Intended use |
@@ -194,13 +215,15 @@ The published data-handling policy is the [Privacy Policy](PRIVACY.md).
 ```text
 trace-to-practice/
 ├── SKILL.md                         # Scope and four-stage workflow
-├── references/                      # Scoring, evidence, and action guidance
+├── references/                      # Scoring, model roles, coverage, and practice guidance
 ├── scripts/build_index.py           # Offline indexer
 ├── tests/test_build_index.py         # Synthetic regression tests
 ├── examples/snapshots/               # Fictional input example
+├── examples/practice-cases.md        # Three fictional implementation cases
 ├── agents/openai.yaml               # Client display metadata
 ├── .github/workflows/test.yml        # Python 3.10–3.13 CI
 ├── assets/readme/                    # Sponsor assets and attribution
+├── assets/templates/                 # Optional memory and project templates
 ├── LICENSE
 ├── README.en.md                      # English overview
 └── README.md                         # Chinese overview
