@@ -1,7 +1,7 @@
 # Privacy Policy — Trace to Practice
 
 Effective date: 2026-10-25  
-Last updated: 2026-10-31<br>
+Last updated: 2026-11-01<br>
 Publisher: wssfk12138 (project maintainer)  
 Contact: https://github.com/wssfk12138/trace-to-practice/issues
 

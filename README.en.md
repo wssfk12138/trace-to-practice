@@ -51,7 +51,7 @@ Other clients or existing installations may use different locations. Follow the 
 
 ### Install a release
 
-Download `trace-to-practice-v1.1.0.zip` from the [v1.1.0 release](https://github.com/wssfk12138/trace-to-practice/releases/tag/v1.1.0). Extract its `trace-to-practice` folder into `~/.agents/skills/`. The resulting path must be `~/.agents/skills/trace-to-practice/SKILL.md`, without an extra version directory. On Windows, use `%USERPROFILE%/.agents/skills/trace-to-practice/`. Preserve local customizations before updating and avoid duplicate installations with the same skill name.
+Download `trace-to-practice-v1.2.0.zip` from the [v1.2.0 release](https://github.com/wssfk12138/trace-to-practice/releases/tag/v1.2.0). Extract its `trace-to-practice` folder into `~/.agents/skills/`. The resulting path must be `~/.agents/skills/trace-to-practice/SKILL.md`, without an extra version directory. On Windows, use `%USERPROFILE%/.agents/skills/trace-to-practice/`. Preserve local customizations before updating and avoid duplicate installations with the same skill name.
 
 This is a standalone skill ZIP with its references and scripts, usable without approval in the OpenAI plugin directory. Invoke `$trace-to-practice` in Codex after installation; refresh or restart if your client does not detect it.
 
@@ -79,10 +79,12 @@ only within existing authorization. End with suggestions for my working habits.
 
 1. **Local scripts** extract candidates, hashes, and evidence locations without model calls.
 2. **A cost-effective model** merges task chains, classifies feedback, attributes outcomes, and proposes scores. Check a small representative batch before scaling up; correct systematic errors first.
-3. **A high-reasoning model** consumes the indexed report, revisits pivotal evidence and disputes, and designs workflow improvements without routinely rereading every source.
+3. **A high-reasoning model** checks the handoff and pivotal judgments, samples original sources independently, then designs workflow improvements without routinely rereading every source.
 4. **Authorized implementation** updates existing authoritative files, verifies changes, and presents working-habit suggestions.
 
 If a stage choice is missing, confirm it before that stage starts. Users may preselect both models or explicitly accept one model for both stages. The skill does not demand proof of model rankings, bind a brand, silently call another provider, or create chats. It defines a workflow and handoff contract, not an automatic model router or a measured savings guarantee. See [model stages and confirmation](references/model-stages.md).
+
+A stage choice must be traceable to the user's actual answer. A submitted question, preselected option, timeout, or the assistant's own statement that approval was received does not grant authorization. Without an answer, stop at the approved scope and end the turn. Per-task attribution and initial scoring can be delivered as organization; cross-task patterns, rule choices, and concrete changes belong to the deeper stage.
 
 ## Input format
 
@@ -125,7 +127,7 @@ Filtering uses turn intervals, not precise per-message timestamps. Other platfor
 |---|---|---|
 | 1. Set the scope | Establish time range, projects, sources, time zone, and authorization | Run manifest and coverage notes |
 | 2. Organize at low cost | Read metadata, user requests, final responses, and subsequent feedback | Candidate cards, task chains, and evidence index |
-| 3. Analyze selectively | Compare positive and negative cases; investigate disputes and evidence gaps | Attribution, confidence, and recommendations |
+| 3. Analyze selectively | Review the handoff and pivotal evidence, sample sources independently, then compare cases and disputes | Review record, attribution, confidence, and recommendations |
 | 4. Apply and verify | Make authorized changes at the smallest appropriate scope and verify them | Change record, verification results, and rollback points |
 
 Findings belong in one of five places: global AGENTS.md rules, project conventions, reusable skills, persistent memory, or suggestions for user working habits. Prefer an existing authoritative location over maintaining duplicate rules.
@@ -149,7 +151,7 @@ or repeat the historical analysis.
 
 Writing files, verifying host discovery, and observing correct behavior in later tasks are separate levels of evidence. Custom filenames do not automatically enable retrieval. Unobserved outcomes remain unverified; the fictional cases are teaching examples, not product efficacy data. Detailed guides and templates are primarily in Chinese.
 
-This section describes the current source workflow. The existing v1.1.0 release linked above does not include these new guides, templates, or cases.
+This section and the installation above describe the v1.2.0 source and release. It includes the practice guide, templates, fictional cases, pre-analysis review, and explicit stage-authorization waits.
 
 ## Index outputs
 
