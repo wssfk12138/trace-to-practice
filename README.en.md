@@ -151,7 +151,7 @@ or repeat the historical analysis.
 
 Writing files, verifying host discovery, and observing correct behavior in later tasks are separate levels of evidence. Custom filenames do not automatically enable retrieval. Unobserved outcomes remain unverified; the fictional cases are teaching examples, not product efficacy data. Detailed guides and templates are primarily in Chinese.
 
-This section and the installation above describe the v1.2.0 source and release. It includes the practice guide, templates, fictional cases, pre-analysis review, and explicit stage-authorization waits.
+This section and the installation above describe the v1.2.0 source and prepared release package. It includes the practice guide, templates, fictional cases, pre-analysis review, and explicit stage-authorization waits. The release link above becomes available after publication.
 
 ## Index outputs
 
