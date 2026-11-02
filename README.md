@@ -9,15 +9,19 @@
   <a href="https://linux.do/"><img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" alt="LINUX DO 社区"></a>
 </p>
 
+<p align="center">
+  <img src="assets/readme/cover.jpg" alt="Trace to Practice · 对话经验蒸馏项目封面" width="1280">
+</p>
+
 <h1 align="center">Trace to Practice</h1>
 
 <p align="center"><strong>对话经验蒸馏：把任务历史变成可复核、可落地的工作流改进。</strong></p>
 
-<p align="center">证据优先 · 本地运行 · 不把“没有反馈”当成满意</p>
+<p align="center">证据优先 · 本地索引 · 不把“没有反馈”当成满意</p>
 
 <p align="center">
-  <a href="#sponsor"><img src="assets/readme/fastai-icon.png" alt="FastAI" height="24" valign="middle"> <img src="https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B%E8%B5%9E%E5%8A%A9%E5%95%86-4F7CFF?style=for-the-badge" alt="FastAI 模型赞助商"></a>
-  <a href="#support"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E8%B5%9E%E5%8A%A9%E6%9C%AC%E9%A1%B9%E7%9B%AE-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信 · 赞助本项目"></a>
+  <a href="#sponsor"><img src="assets/readme/fastai-sponsor-zh.png" alt="FastAI 模型赞助商" width="109" height="28" align="middle"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E8%B5%9E%E5%8A%A9%E6%9C%AC%E9%A1%B9%E7%9B%AE-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信 · 赞助本项目" height="28" align="middle"></a>
 </p>
 
 Trace to Practice 是一个面向 AI 编程助手任务历史的蒸馏技能。它先建立可定位的任务索引，再按需做深度分析，最后把经验落实到规则、项目文档、技能、记忆或使用习惯。
@@ -117,6 +121,10 @@ python scripts/build_index.py \
 ```
 
 ## 工作流
+
+![工作原理：确定边界、本地机械索引、整理与证据绑定、审查与蒸馏、按授权落实、验证与复用](assets/readme/workflow-zh.png)
+
+[查看流程图原图](assets/readme/workflow-zh.png) · 按 01–06 阅读：上排从左到右，下排从右到左。
 
 | 阶段 | 主要动作 | 产出 |
 |---|---|---|
@@ -275,7 +283,7 @@ GitHub Actions 会运行同一套测试和匿名示例索引。CI 配置只有�
 <a id="sponsor"></a>
 ## 赞助商
 
-<h3><img src="assets/readme/fastai-icon.png" alt="FastAI 图标" height="34" valign="middle"> FastAI · 模型赞助商</h3>
+<h3><img src="assets/readme/fastai-icon.png" alt="FastAI 图标" height="34" align="middle"> FastAI · 模型赞助商</h3>
 
 如果你正在寻找稳定、实惠的 AI 模型中转服务，可以看看 [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=trace-to-practice)。它支持 DeepSeek、GLM、Kimi、GPT、Claude 等模型，也提供图片与视频生成能力；国模分组采用大厂自部署模型，注册即送 3 美元体验金。具体套餐、可用模型和服务质量以 FastAI 页面为准。
 

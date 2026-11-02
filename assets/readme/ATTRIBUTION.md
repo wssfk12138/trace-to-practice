@@ -4,7 +4,10 @@
 
 | 素材 | 来源与处理 | 用途与边界 |
 |---|---|---|
+| cover.jpg | 项目作者选用的 AI 生成暖色纸感封面 | 用于本项目 README 与介绍材料 |
+| workflow-zh.png | 根据当前技能工作流生成，经内容核对的中文流程图，延续项目封面风格 | 介绍阶段授权、证据审查与经验落地；不作为效果或节省比例的证明 |
 | fastai-icon.png | 沿用作者维护的 dsh-token-monitor 项目中用于 FastAI 赞助说明的图标；本版本裁去外围空白并缩放为 256 像素 PNG，未重新设计图形 | 标识 README 中的 FastAI 模型赞助商；品牌权利归其权利人。此说明不是上游授权证明，也不授权他人将图标作为自己的品牌 |
+| fastai-sponsor-zh.png / fastai-sponsor-en.png | 将现有 FastAI 图标与 Shields.io 文字徽章排入同一深蓝灰色背景，保留原图标配色并使用白色文字，按 3 倍分辨率导出 | README 顶部的一体化赞助商入口；图标品牌权利同上 |
 | README 中的 LINUX DO 徽章 | 沿用作者 dsh-token-monitor README 的徽章图形，通过 Shields.io 呈现，链接到 https://linux.do/ | 社区链接；不表示社区官方开发、审核或背书本项目 |
 | wechat-sponsor-qr.png | 由项目作者提供并要求沿用的微信赞赏码 | 仅用于本项目自愿支持入口。分叉或再分发时可移除；保留时应明确收款对象仍是原作者，不应改写为自己的收款入口 |
 
